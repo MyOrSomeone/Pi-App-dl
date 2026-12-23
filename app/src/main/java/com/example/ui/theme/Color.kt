@@ -1,0 +1,36 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Warm Editorial Charcoal & Matte Champagne Gold (Dark Theme)
+// Zero muddy blue-slate tint — pure archival rag charcoal & ivory ink
+val CharcoalBg = Color(0xFF141311)
+val CharcoalSurface = Color(0xFF1B1916)
+val CharcoalSurfaceElevated = Color(0xFF23201C)
+val CharcoalSurfaceHigh = Color(0xFF2B2722)
+val IvoryInk = Color(0xFFF2ECE0)
+val StoneMuted = Color(0xFF9B9387)
+val StoneDim = Color(0xFF6E675E)
+val ChampagneGold = Color(0xFFC9A461)
+val ChampagneBright = Color(0xFFE0C080)
+val VermilionAccent = Color(0xFFD05B45)
+val MineralTeal = Color(0xFF73A5A3)
+val MutedSage = Color(0xFF6CA37A)
+val CharcoalHairline = Color(0xFF302C26)
+val CharcoalHairlineGold = Color(0xFF4A3F2B)
+
+// Archival Museum Paper (Light Theme)
+val PaperBg = Color(0xFFF6F2EA)
+val PaperSurface = Color(0xFFEDE7DC)
+val PaperSurfaceElevated = Color(0xFFFCFAF5)
+val PaperSurfaceHigh = Color(0xFFE2DACB)
+val CharcoalOnPaper = Color(0xFF181613)
+val MutedOnPaper = Color(0xFF625B51)
+val DimOnPaper = Color(0xFF8C8477)
+val AntiqueGold = Color(0xFF8C6725)
+val DeepGold = Color(0xFF6E4E15)
+val BrickVermilion = Color(0xFFB33D29)
+val DeepMineralTeal = Color(0xFF2E6A68)
+val ForestSage = Color(0xFF356B44)
+val PaperHairline = Color(0xFFD6CEC0)
+val PaperHairlineGold = Color(0xFFB8A27A)

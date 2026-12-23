@@ -1,0 +1,6 @@
+{
+  "name": "Pi Meridian",
+  "description": "Observatory-themed Pi memorization game with 12 modes, a 10-by-10 decimal catalog, live NASA and cosmic precision scaling, synthesized sound, Pixel-grade haptics, and local records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
